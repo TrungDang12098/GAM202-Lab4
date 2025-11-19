@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\fpt\\GAME3D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69CD09A1-E1A3-05E6-C9C7-89C84C5A0BE7}|Assembly-CSharp.csproj|d:\\fpt\\game3d\\assets\\zombiecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69CD09A1-E1A3-05E6-C9C7-89C84C5A0BE7}|Assembly-CSharp.csproj|solutionrelative:assets\\zombiecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ZombieController.cs",
+              "DocumentMoniker": "D:\\fpt\\GAME3D\\Assets\\ZombieController.cs",
+              "RelativeDocumentMoniker": "Assets\\ZombieController.cs",
+              "ToolTip": "D:\\fpt\\GAME3D\\Assets\\ZombieController.cs",
+              "RelativeToolTip": "Assets\\ZombieController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:46:32.159Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
